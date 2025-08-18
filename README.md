@@ -8,6 +8,7 @@ A way for me to stop making new tabs just to look up what a word or phrase means
 ## Planned features
 - Creating a popup which shows on any page, allowing it to be toggled on and off
 - Adding Icons
+- Streaming of text rather than it just appearing all at once
 
 
 
