@@ -101,7 +101,6 @@ document.addEventListener('mouseup', (e) => {
             const contextData = getContextAroundSelection();
             console.log("Context data:", contextData)
 
-            // mock ai definitions
             try {
                 const definition = await getAIDef(contextData)
                 popup.innerHTML = `
